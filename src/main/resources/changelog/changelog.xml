@@ -1,0 +1,12 @@
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <!-- Включение changelog для H2 -->
+    <include file="h2/changelog_h2.xml" relativeToChangelogFile="true" context="h2"/>
+
+    <!-- Включение changelog для PostgreSQL -->
+    <include file="postgres/changelog_postgres.xml" relativeToChangelogFile="true" context="postgres"/>
+</databaseChangeLog>
